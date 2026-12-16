@@ -38,7 +38,7 @@
     "hasTiles": true,
     "hasFrequency": true,
     "dictionaries": {
-      "letterlicious": "General Dutch word list sourced from Letterlicious, merged with words from OpenTaal's wordlist (5+ letter words only) to fill gaps such as present participles (deelwoorden). Not an official tournament list."
+      "letterlicious": "General Dutch word list sourced from Letterlicious, merged with words from OpenTaal's wordlist (5+ letter words only) to fill gaps such as present participles (deelwoorden), plus the subjunctive (aanvoegende wijs) of every verb, generated from its infinitive. Not an official tournament list."
     }
   },
   "pl": {

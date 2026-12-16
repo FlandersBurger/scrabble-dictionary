@@ -30,6 +30,7 @@
     "bump-versions": "node scripts/bump-versions.js",
     "build-frequency": "node scripts/build-frequency.js",
     "sort-lists": "node scripts/sort-lists.js",
-    "import-lists": "node scripts/import-lists.js"
+    "import-lists": "node scripts/import-lists.js",
+    "add-dutch-subjunctives": "node scripts/add-dutch-subjunctives.js"
   }
 }
