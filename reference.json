@@ -34,7 +34,7 @@
     }
   },
   "nl": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "hasTiles": true,
     "hasFrequency": true,
     "dictionaries": {
