@@ -124,6 +124,12 @@ Each language has its own `version` field in `reference.json`, independent of th
 
 This only works automatically for PRs from branches within this repository (GitHub's `GITHUB_TOKEN` can't push to fork branches). For PRs from forks, bump `version` for any language you touched by hand before merging.
 
+## Publishing to npm
+
+Merging a PR that changes `version` in `package.json` publishes the package: the `Publish to npm` workflow runs on every push to `main`, and when npm doesn't have that version yet it validates the lists, runs `npm publish` and tags the commit `v<version>`. Pushes that leave the version alone publish nothing. Bump the version in its own PR (patch for corrected or added words, minor for a new language or dictionary).
+
+The workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers), so there is no npm token to store or rotate. Set it up once on npmjs.com: the package's Settings → Trusted Publisher → GitHub Actions, with organization or user `FlandersBurger`, repository `scrabble-dictionary` and workflow filename `publish.yml`. Until then the publish step fails with an authentication error; rerun the workflow from the Actions tab once it's set up.
+
 ## Repository setup (do once on GitHub)
 
 This repo is meant to disallow direct pushes/merges to `main` — all changes go through PRs. After pushing this repo to GitHub:
